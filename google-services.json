@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "1050811449182",
+    "project_id": "tanizkart-1dfb4",
+    "storage_bucket": "tanizkart-1dfb4.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:1050811449182:android:c13576707e4e21915259cf",
+        "android_client_info": {
+          "package_name": "com.example.tanizkart"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyAALzj3Cz9W11C6p9ZwbYH8xNXoaWGk4X8"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
